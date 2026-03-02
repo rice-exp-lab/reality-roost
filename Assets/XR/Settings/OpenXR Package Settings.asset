@@ -1772,7 +1772,7 @@ MonoBehaviour:
   - {fileID: -1641120204466911666}
   - {fileID: 1938827170848843245}
   - {fileID: 6360567451069700747}
-  m_renderMode: 1
+  m_renderMode: 0
   m_latencyOptimization: 0
   m_autoColorSubmissionMode: 1
   m_colorSubmissionModes:

@@ -7,14 +7,26 @@ namespace UnityEngine.XR.Templates.MRTTabletopAssets
         [SerializeField]
         Vector3 m_SpawnOffset;
 
+        [SerializeField]
+        [Tooltip("If disabled, the player position will not be reset on start.")]
+        bool m_TeleportPlayerOnStart = true;
+
 
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {
+            var table = FindFirstObjectByType<TableSeatSystem>(FindObjectsInactive.Include);
+            if (table != null)
+                table.gameObject.SetActive(true);
+
+            if (!m_TeleportPlayerOnStart)
+            {
+                Destroy(gameObject);
+                return;
+            }
+
             var m_Head = Camera.main.transform;
 
-            var table = FindFirstObjectByType<TableSeatSystem>(FindObjectsInactive.Include);
-            table.gameObject.SetActive(true);
             // Calculate inverse position difference and apply to the player to make the table to feel like it's in the same place.
             var spawnPos = transform.position - table.tableTop.seats[0].seatTransform.forward * m_SpawnOffset.z + Vector3.up * m_SpawnOffset.y;
             var inversePositionDifference = m_Head.position - spawnPos + (Vector3.down * m_Head.localPosition.y);

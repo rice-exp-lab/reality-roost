@@ -1,0 +1,23 @@
+{
+    "name": "RealityRoost.Host",
+    "rootNamespace": "RealityRoost.Host",
+    "references": [
+        "RealityRoost.Shared",
+        "Unity.Netcode.Runtime",
+        "extOSC",
+        "FMODUnity",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "RR_HOST"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

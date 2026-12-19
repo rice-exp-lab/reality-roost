@@ -10,6 +10,9 @@ TagManager:
   - PlayerHand
   - Destroyer
   - hurtDino
+  - Roost Rig
+  - Hand
+  - Head
   layers:
   - Default
   - TransparentFX

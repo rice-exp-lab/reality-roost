@@ -1,20 +1,36 @@
 {
   "name": "net.xpixels.reality-roost",
-  "version": "0.1.0",
+  "version": "0.6.1",
   "displayName": "Reality Roost SDK",
   "description": "SDK for Reality Roost @ Rice University.",
   "unity": "6000.0",
   "unityRelease": "60f1",
   "author": {
-    "name": "Rice EXP Lab",
+    "name": "Rice EXP LAB",
     "url": "https://xpixels.net/"
   },
-  "dependencies": {},
+  "dependencies": {
+    "com.unity.inputsystem": "1.18.0",
+    "com.unity.netcode.gameobjects": "2.7.0",
+    "com.unity.ugui": "2.0.0",
+    "com.unity.xr.arfoundation": "6.3.1",
+    "com.unity.xr.core-utils": "2.5.3",
+    "com.unity.xr.hands": "1.7.3",
+    "com.unity.xr.interaction.toolkit": "3.3.1",
+    "com.unity.xr.management": "4.5.4",
+    "com.unity.xr.openxr": "1.15.1",
+    "com.unity.xr.compositionlayers": "2.5.0"
+  },
   "samples": [
     {
-      "displayName": "Boot Scenes",
-      "description": "RR_Boot and RR_Calib lifecycle scenes. After importing, add them to your Build Profile scene list: RR_Boot at index 0, RR_Calib at index 1, your experience scenes at 2+.",
-      "path": "Samples~/BootScenes"
+      "displayName": "Required Boot Scenes",
+      "description": "Scenes required for a Reality Roost experience. Ensure RR_Boot is @ index 0, and RR_Calib is @ index 1 in the RR-Host build profile scene list.",
+      "path": "Samples~/Required_Scenes"
+    },
+    {
+      "displayName": "Example Experience Scene",
+      "description": "A scene with a Roost Rig to use as a starting point when making your experiences' scenes.",
+      "path": "Samples~/Example_Scene"
     }
   ]
 }

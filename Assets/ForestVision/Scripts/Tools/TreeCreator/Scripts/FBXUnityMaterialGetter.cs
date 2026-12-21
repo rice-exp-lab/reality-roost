@@ -80,7 +80,7 @@ namespace UnityFBXExporter
 				if(copyMaterials)
 					materialName = gameObj.name + "_" + mat.name;
 
-				int referenceId = Mathf.Abs(mat.GetInstanceID());
+				long referenceId = unchecked((long)EntityId.ToULong(mat.GetEntityId()));
 
 				tempObjectSb.AppendLine();
 				tempObjectSb.AppendLine("\tMaterial: " + referenceId + ", \"Material::" + materialName + "\", \"\" {");
@@ -205,7 +205,7 @@ namespace UnityFBXExporter
 			StringBuilder objectsSb = new StringBuilder();
 			StringBuilder connectionsSb = new StringBuilder();
 
-			int materialId = Mathf.Abs(material.GetInstanceID());
+			long materialId = unchecked((long)EntityId.ToULong(material.GetEntityId()));
 
 			Texture mainTexture = material.GetTexture("_MainTex");
 
@@ -234,7 +234,7 @@ namespace UnityFBXExporter
 		                                        string newPath, 
 		                                        Material material, 
 		                                        string materialName,
-		                                        int materialId,
+		                                        long materialId,
 		                                        bool copyTextures, 
 		                                        string unityExtension, 
 		                                        string textureType, 

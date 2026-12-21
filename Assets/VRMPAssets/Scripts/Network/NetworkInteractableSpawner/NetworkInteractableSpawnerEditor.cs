@@ -120,7 +120,7 @@ public class NetworkInteractableSpawnerEditor : Editor
 
     private string GetFoldoutDataKey(SerializedObject serializedObject)
     {
-        return $"{serializedObject.targetObject.GetInstanceID()}.{serializedObject.targetObject.name}";
+        return $"{serializedObject.targetObject.GetEntityId()}.{serializedObject.targetObject.name}";
     }
 }
 

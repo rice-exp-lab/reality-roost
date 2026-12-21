@@ -62,7 +62,7 @@ namespace XRMultiplayer
 
             if (networkBaseInteractable != null)
             {
-                if (m_UndestroyableInteractables.Contains(networkBaseInteractable) || networkBaseInteractable.isInteracting || networkBaseInteractable.NetworkObject.IsSceneObject.Value) return;
+                if (m_UndestroyableInteractables.Contains(networkBaseInteractable) || networkBaseInteractable.isInteracting || networkBaseInteractable.NetworkObject.InScenePlaced) return;
 
                 // This will prevent objects with multiple colliders from being destroyed multiple times.
                 if (m_DestroyedInteractables.Contains(networkBaseInteractable))

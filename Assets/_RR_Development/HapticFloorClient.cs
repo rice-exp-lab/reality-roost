@@ -61,14 +61,14 @@ namespace RealityRoost.Client.HapticFloor
             StopRumbleServerRpc(tileIndex);
         }
 
-        [ServerRpc(RequireOwnership = false)]
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)]
         private void PlayClipServerRpc(int tileIndex, string clipResourcePath, float intensity, bool loop)
         {
             Debug.Log("[RR][DEBUG] HapticFloorClient: Client requested clip playback!");
             HapticFloorEvents.RaisePlayClipRequested(tileIndex, clipResourcePath, intensity, loop);
         }
 
-        [ServerRpc(RequireOwnership = false)]
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)]
         private void StopRumbleServerRpc(int tileIndex)
         {
             Debug.Log("[RR][DEBUG] HapticFloorClient: Client requested rumble stop!");

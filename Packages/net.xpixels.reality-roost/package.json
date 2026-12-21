@@ -1,10 +1,10 @@
 {
   "name": "net.xpixels.reality-roost",
-  "version": "0.6.1",
+  "version": "0.7.0",
   "displayName": "Reality Roost SDK",
   "description": "SDK for Reality Roost @ Rice University.",
-  "unity": "6000.0",
-  "unityRelease": "60f1",
+  "unity": "6000.7",
+  "unityRelease": "1f1",
   "author": {
     "name": "Rice EXP LAB",
     "url": "https://xpixels.net/"

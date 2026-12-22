@@ -1,6 +1,6 @@
 {
   "name": "net.xpixels.reality-roost",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "displayName": "Reality Roost SDK",
   "description": "SDK for Reality Roost @ Rice University",
   "unity": "6000.7",
@@ -24,7 +24,7 @@
   "samples": [
     {
       "displayName": "Required Boot Scenes",
-      "description": "Scenes required for a Reality Roost experience. Ensure RR_Boot is @ index 0, and RR_Calib is @ index 1 in the RR-Host build profile scene list.",
+      "description": "Scenes required for a Reality Roost experience. Ensure RR_Boot is @ index 0, and RR_Calib is @ index 1 in the Reality Roost build profile scene list.",
       "path": "Samples~/Required_Scenes"
     },
     {

@@ -6,67 +6,10 @@ namespace RealityRoost.Editor
 {
     public static class RRBuildProfileImporter
     {
-#if UNITY_6000_0_OR_NEWER && !UNITY_6000_4_OR_NEWER
-        // Add scenes to build profile
-        [MenuItem("Reality Roost/Add Build Profile", priority = 99)]
-        public static void AddScenesToBuildProfile()
-        {
-            var source = "Packages/net.xpixels.reality-roost/Editor/Build Profiles/RR-Host.asset";
+#if UNITY_6000_7_OR_NEWER
 
-            string[] bootGuids = AssetDatabase.FindAssets(
-         "RR_Boot t:Scene",
-         new[] { "Assets/Samples/Reality Roost SDK" }
-     );
-
-            string[] calibGuids = AssetDatabase.FindAssets(
-                "RR_Calib t:Scene",
-                new[] { "Assets/Samples/Reality Roost SDK" }
-            );
-
-            // Check that Required Boot Scenes sample was imported
-            if (bootGuids.Length == 0 || calibGuids.Length == 0)
-            {
-                EditorUtility.DisplayDialog(
-                    "Required Boot Scenes Missing",
-                    "Please import the 'Required Boot Scenes' sample before adding the RR-Host Build Profile.",
-                    "OK"
-    );
-                return;
-            }
-
-            string rrBootScenePath =
-                AssetDatabase.GUIDToAssetPath(bootGuids[0]);
-
-            string rrCalibScenePath =
-                AssetDatabase.GUIDToAssetPath(calibGuids[0]);
-
-            var profile =
-                AssetDatabase.LoadAssetAtPath<UnityEditor.Build.Profile.BuildProfile>(
-                    source
-                );
-
-            if (profile == null)
-            {
-                Debug.LogError("RR-Host Build Profile could not be loaded.");
-                return;
-            }
-
-            profile.scenes = new[]
-            {
-        new EditorBuildSettingsScene(rrBootScenePath, true),
-        new EditorBuildSettingsScene(rrCalibScenePath, true)
-    };
-
-            EditorUtility.SetDirty(profile);
-            AssetDatabase.SaveAssetIfDirty(profile);
-
-            Debug.Log("RR-Host scenes added successfully.");
-        }
-#endif
-#if UNITY_6000_4_OR_NEWER
-
-        const string Source = "Packages/net.xpixels.reality-roost/Editor/Build Profiles/RR-Host.asset";
-        const string Destination = "Assets/Settings/Build Profiles/RR-Host.asset";
+        const string Source = "Packages/net.xpixels.reality-roost/Editor/Build Profiles/Reality Roost.asset";
+        const string Destination = "Assets/Settings/Build Profiles/Reality Roost.asset";
 
         [MenuItem("Reality Roost/Add Build Profile", priority = 99)]
         public static void AddBuildProfilesToAssets()
@@ -88,13 +31,13 @@ namespace RealityRoost.Editor
             // Copy profile
             if (!AssetDatabase.CopyAsset(Source, Destination))
             {
-                Debug.LogError("Failed to copy RR-Host.");
+                Debug.LogError("Failed to copy Reality Roost build profile.");
                 return;
             }
             AssetDatabase.SaveAssets();
             AssetDatabase.Refresh();
 
-            Debug.Log("RR-Host Build Profile added.");
+            Debug.Log("Reality Roost Build Profile added.");
 
             // Add scenes to build profile
             AddScenesToBuildProfile(Destination);
@@ -116,7 +59,7 @@ namespace RealityRoost.Editor
             {
                 EditorUtility.DisplayDialog(
                     "Required Boot Scenes Missing",
-                    "Please import the 'Required Boot Scenes' sample before adding the RR-Host Build Profile.",
+                    "Please import the 'Required Boot Scenes' sample via Package Manager > Reality Roost SDK > Samples.",
                     "OK"
     );
                 return;
@@ -135,7 +78,7 @@ namespace RealityRoost.Editor
 
             if (profile == null)
             {
-                Debug.LogError("RR-Host Build Profile could not be loaded.");
+                Debug.LogError("Reality Roost Build Profile could not be loaded.");
                 return;
             }
 
@@ -148,7 +91,7 @@ namespace RealityRoost.Editor
             EditorUtility.SetDirty(profile);
             AssetDatabase.SaveAssetIfDirty(profile);
 
-            Debug.Log("RR-Host scenes added successfully.");
+            Debug.Log("Scenes added successfully to Reality Roost Build Profile.");
         }
 #endif
         }

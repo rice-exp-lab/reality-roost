@@ -2,6 +2,34 @@
 
 
 
+\[0.7.2] - 12/22/2026
+
+
+
+Build Profile Updates
+
+\- Renamed 'RR-Host' build profile to 'Reality Roost'. Updated script paths.
+
+\- Removed RR-Client build profile.
+
+\- Removed README.md.
+
+\- Added EXP LAB logo as Reality Roost build profile's default icon. Removed old icon.
+
+\- Removed code from previous SDK supported version
+
+
+
+
+
+\[0.7.1] - 12/22/2026
+
+
+
+Added CHANGELOG, Documentation links to SDK.
+
+
+
 \[0.7.0] - 12/21/2026
 
 

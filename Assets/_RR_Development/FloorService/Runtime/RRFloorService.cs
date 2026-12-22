@@ -114,7 +114,8 @@ namespace RealityRoost.Shared.HapticFloor
             presetOwner = owner;
         }
         public void StopSequence() { StopAll(); }
-        [ServerRpc(RequireOwnership = false)] private void PlaySequenceServerRpc(string key)
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)]
+        private void PlaySequenceServerRpc(string key)
         {
             if (sequence != null && !string.IsNullOrEmpty(key) && key == sequenceAssetKey) PlaySequence();
             else Debug.LogError("[RR][ERROR] FloorService: Assign the same sequence preset on the host and client.", this);
@@ -201,7 +202,7 @@ namespace RealityRoost.Shared.HapticFloor
             else Debug.LogWarning("[RR][WARN] FloorService: Connect to the host and assign the same imported AudioClip to Floor Service in both builds.", this);
         }
 
-        [ServerRpc(RequireOwnership = false)]
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)]
         private void PlayClipServerRpc(string assetKey, int tiles, float intensity, bool loop)
         {
             // Resolve this controller's shared asset; audio buffers never travel through an RPC.
@@ -231,10 +232,10 @@ namespace RealityRoost.Shared.HapticFloor
             if (CanAccessService) { TickConnection(); Connection.StopAll(); }
             else if (IsSpawned && IsClient) StopAllServerRpc();
         }
-        [ServerRpc(RequireOwnership = false)] private void PlayServerRpc(int tile, string sound, float intensity, bool loop) { Play(tile, sound, intensity, loop); }
-        [ServerRpc(RequireOwnership = false)] private void StopServerRpc(int tile) { Stop(tile); }
-        [ServerRpc(RequireOwnership = false)] private void StopAllServerRpc() { StopAll(); }
-        [ServerRpc(RequireOwnership = false)] private void PlayGroupServerRpc(int tiles, string sound, float intensity, bool loop) { PlayGroup((FloorTiles)tiles, sound, intensity, loop); }
-        [ServerRpc(RequireOwnership = false)] private void StopGroupServerRpc(int tiles) { StopGroup((FloorTiles)tiles); }
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] private void PlayServerRpc(int tile, string sound, float intensity, bool loop) { Play(tile, sound, intensity, loop); }
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] private void StopServerRpc(int tile) { Stop(tile); }
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] private void StopAllServerRpc() { StopAll(); }
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] private void PlayGroupServerRpc(int tiles, string sound, float intensity, bool loop) { PlayGroup((FloorTiles)tiles, sound, intensity, loop); }
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)] private void StopGroupServerRpc(int tiles) { StopGroup((FloorTiles)tiles); }
     }
 }

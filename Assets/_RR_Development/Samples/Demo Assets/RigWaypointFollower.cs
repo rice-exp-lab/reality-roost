@@ -1,6 +1,5 @@
 using Unity.Netcode;
 using UnityEngine;
-using Valve.VR.InteractionSystem;
 
 public class RigWaypointFollower : NetworkBehaviour
 {

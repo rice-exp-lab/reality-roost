@@ -268,8 +268,8 @@ namespace RealityRoost.WorldRail
             RideCompletedAt=Now;Set(ReturnStage,Phase.Complete,cursor);status="Returned to GrandStation";
             run=null;
         }
-        [ServerRpc(RequireOwnership=false)]
-        void ReportReadyServerRpc(int stage,bool prepared,ServerRpcParams rpc=default)
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)]
+        void ReportReadyServerRpc(int stage,bool prepared,RpcParams rpc=default)
         {
             if(Current.phase!=Phase.Loading||Current.stage!=stage)return;
             (prepared?preparedPeers:retiredPeers).Add(rpc.Receive.SenderClientId);
@@ -280,8 +280,8 @@ namespace RealityRoost.WorldRail
             var env = EnvironmentAt(prepared ? stage + 1 : stage);
             return env&&(prepared?env.Prepared:env.Retired);
         }
-        [ServerRpc(RequireOwnership=false)]
-        void ReportProgressServerRpc(int stage,int version,ServerRpcParams rpc=default)
+        [Rpc(SendTo.Server, InvokePermission = RpcInvokePermission.Everyone)]
+        void ReportProgressServerRpc(int stage,int version,RpcParams rpc=default)
         {
             if(Current.phase!=Phase.Loading||Current.stage!=stage)return;
             ulong id=rpc.Receive.SenderClientId;

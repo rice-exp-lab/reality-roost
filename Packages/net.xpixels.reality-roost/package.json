@@ -1,8 +1,8 @@
 {
   "name": "net.xpixels.reality-roost",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "displayName": "Reality Roost SDK",
-  "description": "SDK for Reality Roost @ Rice University.",
+  "description": "SDK for Reality Roost @ Rice University",
   "unity": "6000.7",
   "unityRelease": "1f1",
   "author": {
@@ -32,5 +32,7 @@
       "description": "A scene with a Roost Rig to use as a starting point when making your experiences' scenes.",
       "path": "Samples~/Example_Scene"
     }
-  ]
+  ],
+  "documentationUrl": "https://docs.google.com/document/d/1LHKBSlHj_9NQMtO9amqp8JKxMMZrn8wrsUCqYLzCPzg/edit?usp=sharing",
+  "changelogUrl": "https://github.com/rice-exp-lab/reality-roost/blob/main/Packages/net.xpixels.reality-roost/CHANGELOG.md"
 }

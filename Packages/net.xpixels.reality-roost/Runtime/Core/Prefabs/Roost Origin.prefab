@@ -5622,8 +5622,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Scene Switcher
   m_TextDirection: 0
-  m_fontAsset: {fileID: 11400000, guid: 3e978318497e488f961a9b2fb0cd60a8, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 3e978318497e488f961a9b2fb0cd60a8, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8c5ed5778b218774f85542302acc4021, type: 2}
+  m_sharedMaterial: {fileID: 4687939059374929122, guid: 8c5ed5778b218774f85542302acc4021, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -9223,7 +9223,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  GlobalObjectIdHash: 2931023545
+  GlobalObjectIdHash: 2793444712
   InScenePlacedSourceGlobalObjectIdHash: 2931023545
   GhostObject: {fileID: 0}
   HasGhost: 0

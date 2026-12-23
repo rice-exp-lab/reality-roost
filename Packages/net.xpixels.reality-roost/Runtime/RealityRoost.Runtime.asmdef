@@ -8,8 +8,7 @@
         "Unity.InputSystem",
         "Unity.XR.Management",
         "Unity.XR.Interaction.Toolkit",
-        "Unity.XR.CoreUtils",
-        "extOSC"
+        "Unity.XR.CoreUtils"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],

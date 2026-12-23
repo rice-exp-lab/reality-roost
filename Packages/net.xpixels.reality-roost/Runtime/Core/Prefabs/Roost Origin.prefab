@@ -9627,7 +9627,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5a57f767e5e46a458fc5d3c628d0cbb, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  GlobalObjectIdHash: 3911466767
+  GlobalObjectIdHash: 2793444712
   InScenePlacedSourceGlobalObjectIdHash: 2931023545
   GhostObject: {fileID: 0}
   HasGhost: 0
@@ -9955,7 +9955,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f9ac216f0eb04754b1d938aac6380b31, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_RayInteractor: {fileID: 5217626777024933042}
+  m_RayInteractor: {fileID: 0}
   m_NearFarInteractor: {fileID: 3700456683984980334}
   m_TeleportInteractor: {fileID: 5217626777024933042}
   m_TeleportMode: {fileID: 0}
@@ -11093,7 +11093,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f9ac216f0eb04754b1d938aac6380b31, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_RayInteractor: {fileID: 7608795851488381099}
+  m_RayInteractor: {fileID: 0}
   m_NearFarInteractor: {fileID: 5929595866803738609}
   m_TeleportInteractor: {fileID: 7608795851488381099}
   m_TeleportMode: {fileID: 0}

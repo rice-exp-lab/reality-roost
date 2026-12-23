@@ -9612,7 +9612,6 @@ Transform:
   m_Children:
   - {fileID: 5304063584538247828}
   - {fileID: 3710347743477183453}
-  - {fileID: 6085053993895337618}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &6026392181008459389
@@ -15465,7 +15464,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_ActionAssets:
   - {fileID: -944628639613478452, guid: c348712bda248c246b8c49b3db54643f, type: 3}
-  - {fileID: -944628639613478452, guid: 80423f0f53eeb2c4782326e7fc89061d, type: 3}
 --- !u!114 &1779753415747198091
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -16288,51 +16286,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 4792667107830472444}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &7233832921989483668
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6085053993895337618}
-  - component: {fileID: 7551302955467108006}
-  m_Layer: 0
-  m_Name: Calibration Manager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &6085053993895337618
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7233832921989483668}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2634810508945391131}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &7551302955467108006
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7233832921989483668}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 060641b4d680b334f9f8b0d80d6c7126, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _calibrationMode: 0
 --- !u!1 &7285534270164236184
 GameObject:
   m_ObjectHideFlags: 0

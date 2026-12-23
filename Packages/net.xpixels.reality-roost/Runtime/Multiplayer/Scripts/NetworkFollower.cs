@@ -42,7 +42,7 @@ public class NetworkFollower : NetworkBehaviour
                 Debug.LogError("Could not find Right Controller Target in scene!");    
             }
 
-            if (CalibrationState.Value == CalibrationMode.FullBody)
+            if (AvatarCalibrationState.Value == AvatarCalibrationMode.FullBody)
             {
                 leftAnkleRef = GameObject.Find("Left Ankle Target");
                 if (leftAnkleRef == null)
@@ -71,7 +71,7 @@ public class NetworkFollower : NetworkBehaviour
             FollowTransform(leftController, leftControllerRef);
             FollowTransform(rightController, rightControllerRef);
             
-            if (CalibrationState.Value == CalibrationMode.FullBody)
+            if (AvatarCalibrationMode.Value == AvatarCalibrationMode.FullBody)
             {
                 FollowTransform(leftAnkle, leftAnkleRef);
                 FollowTransform (rightAnkle, rightAnkleRef);

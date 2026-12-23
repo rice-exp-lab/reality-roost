@@ -6,7 +6,7 @@ using UnityEngine.UI;
 
 public class AvatarCalibrator : MonoBehaviour
 {
-    [SerializeField] private CalibrationMode _calibrationMode;
+    [SerializeField] private AvatarCalibrationMode _calibrationMode;
 
     private float _playerEyeHeight; // Real life user
     private float _avatarEyeHeight; // Avatar model height
@@ -17,7 +17,7 @@ public class AvatarCalibrator : MonoBehaviour
 
     private void Start()
     {
-        CalibrationState.Value = _calibrationMode;
+        AvatarCalibrationState.Value = _calibrationMode;
     }
     /// <summary>
     /// Toggles VRIK before and after avatar calibration
@@ -37,10 +37,10 @@ public class AvatarCalibrator : MonoBehaviour
     {
         switch(_calibrationMode)
         {
-            case CalibrationMode.ThreePoint:
+            case AvatarCalibrationMode.ThreePoint:
                 Calibrate3PT(avatar, animator);
                 break;
-            case CalibrationMode.FullBody:
+            case AvatarCalibrationMode.FullBody:
                 _leftAnkleTarget = GameObject.Find("Left Ankle Target");
                 _rightAnkleTarget = GameObject.Find("Right Ankle Target");
                 CalibrateFBT(avatar, animator, _leftAnkleTarget, _rightAnkleTarget);

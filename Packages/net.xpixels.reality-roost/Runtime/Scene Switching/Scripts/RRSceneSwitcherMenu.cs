@@ -13,7 +13,7 @@ namespace RealityRoost.Runtime.SceneSwitching
         [SerializeField] private RRSceneSwitcher switcher;
         [Tooltip("Content transform the scene rows are instantiated under (Scroll View/Viewport/Content).")]
         [SerializeField] private Transform contentParent;
-        [Tooltip("Scene row prefab (project asset made from 'Scene UI Prefab (Calib)').")]
+        [Tooltip("Scene slot prefab used to populate the scene selection menu.")]
         [SerializeField] private RRSceneSlotUI sceneSlotPrefab;
         [Tooltip("First Build Settings index to list. RR_Boot = index 0, and is never a switch target, so this defaults to 1 (RR_Calib).")]
         [SerializeField] private int firstSwitchableBuildIndex = 1;

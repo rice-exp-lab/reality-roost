@@ -26,7 +26,8 @@ namespace RealityRoost.Editor
                     "Starter Assets",
                     "Hands Interaction Demo",
                     "XR Interaction Simulator",
-                    "Spatial Keyboard"
+                    "Spatial Keyboard",
+                    "XR Device Simulator"
                 }
             },
             {
@@ -37,7 +38,7 @@ namespace RealityRoost.Editor
             }
         };
 
-        // Pulls open Unity XR Setings for easy-access
+        // Opens Unity XR Setings for easy-access
         [MenuItem("Reality Roost/Open XR Settings", priority = 98)]
         public static void OpenXRSettings()
         {

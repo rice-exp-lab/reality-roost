@@ -3,7 +3,7 @@ using UnityEngine;
 using Unity.Netcode;
 using UnityEngine.Events;
 
-namespace RealityRoost.Shared.HapticFloor
+namespace RealityRoost.Runtime.HapticFloor
 {
     /// <summary>
     /// Plays one clip or preset through Floor Service when the scene starts or a script or event triggers it.

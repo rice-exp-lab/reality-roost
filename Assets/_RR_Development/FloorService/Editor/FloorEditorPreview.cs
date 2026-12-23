@@ -3,7 +3,7 @@ using UnityEditor;
 using UnityEditor.SceneManagement;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using RealityRoost.Shared.HapticFloor;
+using RealityRoost.Runtime.HapticFloor;
 
 namespace RealityRoost.Editor
 {

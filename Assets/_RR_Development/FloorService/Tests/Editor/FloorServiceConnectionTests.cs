@@ -7,7 +7,7 @@ using System.Net.Sockets;
 using System.Text;
 using System.Threading.Tasks;
 using NUnit.Framework;
-using RealityRoost.Shared.HapticFloor;
+using RealityRoost.Runtime.HapticFloor;
 using UnityEngine;
 using UnityEngine.TestTools;
 

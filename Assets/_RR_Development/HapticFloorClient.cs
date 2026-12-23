@@ -1,8 +1,8 @@
-using RealityRoost.Shared.HapticFloor;
+using RealityRoost.Runtime.HapticFloor;
 using Unity.Netcode;
 using UnityEngine;
 
-namespace RealityRoost.Client.HapticFloor
+namespace RealityRoost.Runtime.HapticFloor
 {
     public class HapticFloorClient : NetworkBehaviour
     {

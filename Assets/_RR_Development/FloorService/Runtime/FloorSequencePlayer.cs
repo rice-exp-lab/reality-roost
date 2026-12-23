@@ -1,6 +1,6 @@
 using System;
 
-namespace RealityRoost.Shared.HapticFloor
+namespace RealityRoost.Runtime.HapticFloor
 {
     // Driven by the host/editor clock. HTTP delivery is approximate, not sample-scheduled.
     /// <summary>

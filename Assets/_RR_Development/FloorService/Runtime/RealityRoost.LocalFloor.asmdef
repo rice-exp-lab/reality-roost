@@ -1,6 +1,6 @@
 {
     "name": "RealityRoost.LocalFloor",
-    "rootNamespace": "RealityRoost.Shared.HapticFloor",
+    "rootNamespace": "RealityRoost.Runtime.HapticFloor",
     "references": ["Unity.Netcode.Runtime"],
     "autoReferenced": true
 }

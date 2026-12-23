@@ -1,4 +1,4 @@
-using RealityRoost.Shared.HapticFloor;
+using RealityRoost.Runtime.HapticFloor;
 
 using UnityEditor;
 

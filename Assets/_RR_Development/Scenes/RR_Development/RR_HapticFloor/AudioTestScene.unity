@@ -1466,8 +1466,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 535247903}
-        m_TargetAssemblyTypeName: RealityRoost.Client.HapticFloor.RRHapticEmitter,
-          RealityRoost.Client
+        m_TargetAssemblyTypeName: RealityRoost.Runtime.HapticFloor.RRHapticEmitter,
+          Assembly-CSharp
         m_MethodName: Play
         m_Mode: 4
         m_Arguments:
@@ -3781,8 +3781,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1645203444}
-        m_TargetAssemblyTypeName: RealityRoost.Client.HapticFloor.RRHapticEmitter,
-          RealityRoost.Client
+        m_TargetAssemblyTypeName: RealityRoost.Runtime.HapticFloor.RRHapticEmitter,
+          Assembly-CSharp
         m_MethodName: Play
         m_Mode: 4
         m_Arguments:

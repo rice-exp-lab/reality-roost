@@ -1,4 +1,4 @@
-namespace RealityRoost.Shared.HapticFloor
+namespace RealityRoost.Runtime.HapticFloor
 {
     public static class HapticConstants
     {

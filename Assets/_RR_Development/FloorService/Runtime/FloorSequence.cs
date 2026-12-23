@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace RealityRoost.Shared.HapticFloor
+namespace RealityRoost.Runtime.HapticFloor
 {
     [Serializable]
     public class FloorSequenceStep

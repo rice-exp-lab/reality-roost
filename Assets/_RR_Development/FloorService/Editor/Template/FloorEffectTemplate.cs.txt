@@ -1,5 +1,5 @@
 using UnityEngine;
-using RealityRoost.Shared.HapticFloor;
+//using RealityRoost.Runtime.HapticFloor;
 
 /// <summary>
 /// Connects scene events to Floor Player so they can start or stop this effect.

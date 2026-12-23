@@ -1,6 +1,6 @@
 using UnityEditor;
 using UnityEngine;
-using RealityRoost.Shared.HapticFloor;
+using RealityRoost.Runtime.HapticFloor;
 
 namespace RealityRoost.Editor
 {

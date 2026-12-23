@@ -3,7 +3,7 @@ using System.IO;
 using System.Text;
 using UnityEngine;
 
-namespace RealityRoost.Shared.HapticFloor
+namespace RealityRoost.Runtime.HapticFloor
 {
     /// <summary>
     /// Converts a Unity AudioClip to WAV data so Floor Software can play it.

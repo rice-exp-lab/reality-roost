@@ -1,4 +1,4 @@
-using RealityRoost.Shared.HapticFloor;
+using RealityRoost.Runtime.HapticFloor;
 using UnityEngine;
 
 #if UNITY_EDITOR
@@ -6,7 +6,7 @@ using System;
 using UnityEditor;
 #endif
 
-namespace RealityRoost.Client.HapticFloor
+namespace RealityRoost.Runtime.HapticFloor
 {
     // Drop this on any GameObject that should be able to rumble the tile underneath it.
     // Drag an AudioClip from a Resources/ folder into audioClip and call Play()/Stop().

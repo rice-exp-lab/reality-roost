@@ -1,6 +1,6 @@
 using UnityEngine;
 
-namespace RealityRoost.Shared.HapticFloor
+namespace RealityRoost.Runtime.HapticFloor
 {
     public static class HapticFloorUtils
     {

@@ -2,8 +2,8 @@ using System;
 using System.Collections.Generic;
 using System.Runtime.InteropServices;
 using extOSC;
-using RealityRoost.Shared.Core;
-using RealityRoost.Shared.HapticFloor;
+using RealityRoost.Runtime.Core;
+using RealityRoost.Runtime.HapticFloor;
 using UnityEngine;
 
 namespace RealityRoost.Host.HapticFloor

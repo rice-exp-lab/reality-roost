@@ -1,6 +1,6 @@
 using System;
 
-namespace RealityRoost.Shared.HapticFloor
+namespace RealityRoost.Runtime.HapticFloor
 {
     public static class HapticFloorEvents
     {

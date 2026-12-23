@@ -1,7 +1,7 @@
 using Unity.Netcode;
 using UnityEngine;
 
-namespace RealityRoost.Shared.HapticFloor
+namespace RealityRoost.Runtime.HapticFloor
 {
     /// <summary>
     /// Connects the scene to Floor Software on the host and reports when the floor is ready to play.

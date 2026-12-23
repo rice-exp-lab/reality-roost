@@ -1,4 +1,4 @@
-using RealityRoost.Client.HapticFloor;
+using RealityRoost.Runtime.HapticFloor;
 using UnityEngine;
 
 public class HapticFloorTestTrigger : MonoBehaviour

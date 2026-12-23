@@ -1,10 +1,7 @@
 {
     "name": "RealityRoost.Editor",
     "rootNamespace": "RealityRoost.Editor",
-    "references": [
-        "RealityRoost.Shared",
-        "RealityRoost.Client"
-    ],
+    "references": [],
     "includePlatforms": [
         "Editor"
     ],

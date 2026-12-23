@@ -387,8 +387,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 6631613561308074105}
-        m_TargetAssemblyTypeName: RealityRoost.Client.SpatialCalibration.RRSpatialCalibrator,
-          RealityRoost.Client
+        m_TargetAssemblyTypeName: RealityRoost.Runtime.SpatialCalibration.RRSpatialCalibrator,
+          RealityRoost.Runtime
         m_MethodName: NudgeYaw
         m_Mode: 4
         m_Arguments:
@@ -1284,8 +1284,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 6631613561308074105}
-        m_TargetAssemblyTypeName: RealityRoost.Client.SpatialCalibration.RRSpatialCalibrator,
-          RealityRoost.Client
+        m_TargetAssemblyTypeName: RealityRoost.Runtime.SpatialCalibration.RRSpatialCalibrator,
+          RealityRoost.Runtime
         m_MethodName: ResetCalibration
         m_Mode: 1
         m_Arguments:
@@ -1449,8 +1449,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 6631613561308074105}
-        m_TargetAssemblyTypeName: RealityRoost.Client.SpatialCalibration.RRSpatialCalibrator,
-          RealityRoost.Client
+        m_TargetAssemblyTypeName: RealityRoost.Runtime.SpatialCalibration.RRSpatialCalibrator,
+          RealityRoost.Runtime
         m_MethodName: SelectBackLeft
         m_Mode: 1
         m_Arguments:
@@ -3025,8 +3025,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 6631613561308074105}
-        m_TargetAssemblyTypeName: RealityRoost.Client.SpatialCalibration.RRSpatialCalibrator,
-          RealityRoost.Client
+        m_TargetAssemblyTypeName: RealityRoost.Runtime.SpatialCalibration.RRSpatialCalibrator,
+          RealityRoost.Runtime
         m_MethodName: SelectBackRight
         m_Mode: 1
         m_Arguments:
@@ -3159,8 +3159,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 6631613561308074105}
-        m_TargetAssemblyTypeName: RealityRoost.Client.SpatialCalibration.RRSpatialCalibrator,
-          RealityRoost.Client
+        m_TargetAssemblyTypeName: RealityRoost.Runtime.SpatialCalibration.RRSpatialCalibrator,
+          RealityRoost.Runtime
         m_MethodName: NudgeSelectedX
         m_Mode: 4
         m_Arguments:
@@ -5752,8 +5752,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 6631613561308074105}
-        m_TargetAssemblyTypeName: RealityRoost.Client.SpatialCalibration.RRSpatialCalibrator,
-          RealityRoost.Client
+        m_TargetAssemblyTypeName: RealityRoost.Runtime.SpatialCalibration.RRSpatialCalibrator,
+          RealityRoost.Runtime
         m_MethodName: NudgeSelectedZ
         m_Mode: 4
         m_Arguments:
@@ -6905,8 +6905,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 6631613561308074105}
-        m_TargetAssemblyTypeName: RealityRoost.Client.SpatialCalibration.RRSpatialCalibrator,
-          RealityRoost.Client
+        m_TargetAssemblyTypeName: RealityRoost.Runtime.SpatialCalibration.RRSpatialCalibrator,
+          RealityRoost.Runtime
         m_MethodName: NudgeSelectedZ
         m_Mode: 4
         m_Arguments:
@@ -7300,8 +7300,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 6631613561308074105}
-        m_TargetAssemblyTypeName: RealityRoost.Client.SpatialCalibration.RRSpatialCalibrator,
-          RealityRoost.Client
+        m_TargetAssemblyTypeName: RealityRoost.Runtime.SpatialCalibration.RRSpatialCalibrator,
+          RealityRoost.Runtime
         m_MethodName: NudgeYaw
         m_Mode: 4
         m_Arguments:
@@ -7846,8 +7846,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 6631613561308074105}
-        m_TargetAssemblyTypeName: RealityRoost.Client.SpatialCalibration.RRSpatialCalibrator,
-          RealityRoost.Client
+        m_TargetAssemblyTypeName: RealityRoost.Runtime.SpatialCalibration.RRSpatialCalibrator,
+          RealityRoost.Runtime
         m_MethodName: NudgeSelectedX
         m_Mode: 4
         m_Arguments:

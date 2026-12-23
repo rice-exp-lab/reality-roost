@@ -1,4 +1,4 @@
-Shader "Roost/TextMeshPro/Distance Field Overlay" {
+Shader "Roost/TextMeshPro/Distance Field" {
 
 Properties {
 	_FaceTex			("Face Texture", 2D) = "white" {}
@@ -88,9 +88,9 @@ Properties {
 SubShader {
 
 	Tags
-  {
+	{
         "RenderPipeline"="UniversalPipeline"
-		"Queue"="Overlay"
+		"Queue"="Transparent"
 		"IgnoreProjector"="True"
 		"RenderType"="Transparent"
 	}
@@ -108,7 +108,7 @@ SubShader {
 	ZWrite Off
 	Lighting Off
 	Fog { Mode Off }
-	ZTest Always
+	ZTest [unity_GUIZTestMode]
 	Blend One OneMinusSrcAlpha
 	ColorMask [_ColorMask]
 
@@ -125,7 +125,7 @@ SubShader {
 		#pragma multi_compile __ UNITY_UI_CLIP_RECT
 		#pragma multi_compile __ UNITY_UI_ALPHACLIP
 
-		#include "Packages/net.xpixels.reality-roost/Runtime/Shared/Shaders/RoostURPUIBridge.hlsl"
+		#include "Packages/net.xpixels.reality-roost/Runtime/Rendering/Shaders/RoostURPUIBridge.hlsl"
 
 		#include "TMPro_Properties.cginc"
 		#include "TMPro.cginc"
@@ -156,15 +156,15 @@ SubShader {
 			fixed4	underlayColor	: COLOR1;
 		    #endif
 
-			float4 textures			: TEXCOORD5;
+		    float4 textures			: TEXCOORD5;
 		};
 
 		// Used by Unity internally to handle Texture Tiling and Offset.
-		uniform float4	_FaceTex_ST;
-		uniform float4	_OutlineTex_ST;
-		uniform float	_UIMaskSoftnessX;
-        uniform float	_UIMaskSoftnessY;
-        uniform int     _UIVertexColorAlwaysGammaSpace;
+		float4 _FaceTex_ST;
+		float4 _OutlineTex_ST;
+		float _UIMaskSoftnessX;
+        float _UIMaskSoftnessY;
+        int _UIVertexColorAlwaysGammaSpace;
 
 		pixel_t VertShader(vertex_t input)
 		{
@@ -194,7 +194,7 @@ SubShader {
 
 			float bias =(.5 - weight) + (.5 / scale);
 
-			float alphaClip = (1.0 - _OutlineWidth*_ScaleRatioA - _OutlineSoftness*_ScaleRatioA);
+			float alphaClip = (1.0 - _OutlineWidth * _ScaleRatioA - _OutlineSoftness * _ScaleRatioA);
 
 		    #if GLOW_ON
 			alphaClip = min(alphaClip, 1.0 - _GlowOffset * _ScaleRatioB - _GlowOuter * _ScaleRatioB);
@@ -309,7 +309,7 @@ SubShader {
 			faceColor.rgb += glowColor.rgb * glowColor.a;
 		    #endif
 
-		    // Alternative implementation to UnityGet2DClipping with support for softness.
+		// Alternative implementation to UnityGet2DClipping with support for softness.
 		    #if UNITY_UI_CLIP_RECT
 			half2 m = saturate((_ClipRect.zw - _ClipRect.xy - abs(input.mask.xy)) * input.mask.zw);
 			faceColor *= m.x * m.y;
@@ -319,7 +319,7 @@ SubShader {
 			clip(faceColor.a - 0.001);
 		    #endif
 
-			return faceColor * input.color.a;
+		    return faceColor * input.color.a;
 		}
 		ENDHLSL
 	}
@@ -328,8 +328,8 @@ SubShader {
 SubShader {
 
 	Tags
-  {
-		"Queue"="Overlay"
+	{
+		"Queue"="Transparent"
 		"IgnoreProjector"="True"
 		"RenderType"="Transparent"
 	}
@@ -347,7 +347,7 @@ SubShader {
 	ZWrite Off
 	Lighting Off
 	Fog { Mode Off }
-	ZTest Always
+	ZTest [unity_GUIZTestMode]
 	Blend One OneMinusSrcAlpha
 	ColorMask [_ColorMask]
 
@@ -394,15 +394,15 @@ SubShader {
 			fixed4	underlayColor	: COLOR1;
 		    #endif
 
-			float4 textures			: TEXCOORD5;
+		    float4 textures			: TEXCOORD5;
 		};
 
 		// Used by Unity internally to handle Texture Tiling and Offset.
-		uniform float4	_FaceTex_ST;
-		uniform float4	_OutlineTex_ST;
-		uniform float	_UIMaskSoftnessX;
-        uniform float	_UIMaskSoftnessY;
-        uniform int     _UIVertexColorAlwaysGammaSpace;
+		float4 _FaceTex_ST;
+		float4 _OutlineTex_ST;
+		float _UIMaskSoftnessX;
+        float _UIMaskSoftnessY;
+        int _UIVertexColorAlwaysGammaSpace;
 
 		pixel_t VertShader(vertex_t input)
 		{
@@ -432,7 +432,7 @@ SubShader {
 
 			float bias =(.5 - weight) + (.5 / scale);
 
-			float alphaClip = (1.0 - _OutlineWidth*_ScaleRatioA - _OutlineSoftness*_ScaleRatioA);
+			float alphaClip = (1.0 - _OutlineWidth * _ScaleRatioA - _OutlineSoftness * _ScaleRatioA);
 
 		    #if GLOW_ON
 			alphaClip = min(alphaClip, 1.0 - _GlowOffset * _ScaleRatioB - _GlowOuter * _ScaleRatioB);
@@ -546,7 +546,7 @@ SubShader {
 			faceColor.rgb += glowColor.rgb * glowColor.a;
 		    #endif
 
-		    // Alternative implementation to UnityGet2DClipping with support for softness.
+		// Alternative implementation to UnityGet2DClipping with support for softness.
 		    #if UNITY_UI_CLIP_RECT
 			half2 m = saturate((_ClipRect.zw - _ClipRect.xy - abs(input.mask.xy)) * input.mask.zw);
 			faceColor *= m.x * m.y;
@@ -556,7 +556,7 @@ SubShader {
 			clip(faceColor.a - 0.001);
 		    #endif
 
-			return faceColor * input.color.a;
+  		    return faceColor * input.color.a;
 		}
 		ENDCG
 	}

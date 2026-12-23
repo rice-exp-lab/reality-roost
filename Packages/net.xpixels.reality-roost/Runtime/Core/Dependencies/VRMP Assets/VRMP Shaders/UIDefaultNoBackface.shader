@@ -52,7 +52,7 @@ SubShader
             #pragma multi_compile_instancing
             #pragma vertex vert
             #pragma fragment frag
-            #include "Packages/net.xpixels.reality-roost/Runtime/Shared/Shaders/RoostURPUIBridge.hlsl"
+            #include "Packages/net.xpixels.reality-roost/Runtime/Rendering/Shaders/RoostURPUIBridge.hlsl"
 
             struct appdata_t
             {
